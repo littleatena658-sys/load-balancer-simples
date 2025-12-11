@@ -2,22 +2,22 @@
 <html>
 <head>
     <meta charset="UTF-8">
-    <title>Balanceador Simples</title>
+    <title>Balanceador de Carga</title>
     <script>
-        // URLs das suas WebApps
+        // Lista das suas duas WebApps
         const apps = [
-            "https://webapp-a.onrender.com",
-            "https://webapp-b-gdj8.onrender.com"
+            "https://webapp-a-1.onrender.com",
+            "https://webapp-b-1.onrender.com"
         ];
 
-        // Escolhe uma aleatória
+        // Escolhe uma das duas aleatoriamente
         const destino = apps[Math.floor(Math.random() * apps.length)];
 
-        // Redireciona automaticamente
+        // Redireciona o usuário automaticamente
         window.location.href = destino;
     </script>
 </head>
 <body>
-    <h1>Redirecionando...</h1>
+    <h1>Redirecionando para uma das WebApps...</h1>
 </body>
 </html>
