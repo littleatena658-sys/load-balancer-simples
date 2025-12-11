@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Balanceador Simples</title>
+    <script>
+        // URLs das suas WebApps
+        const apps = [
+            "https://webapp-a.onrender.com",
+            "https://webapp-b-gdj8.onrender.com"
+        ];
+
+        // Escolhe uma aleatória
+        const destino = apps[Math.floor(Math.random() * apps.length)];
+
+        // Redireciona automaticamente
+        window.location.href = destino;
+    </script>
+</head>
+<body>
+    <h1>Redirecionando...</h1>
+</body>
+</html>
