@@ -4,16 +4,11 @@
     <meta charset="UTF-8">
     <title>Balanceador de Carga</title>
     <script>
-        // Lista das suas duas WebApps
         const apps = [
             "https://webapp-a-2.onrender.com",
             "https://webapp-b-2.onrender.com"
         ];
-
-        // Escolhe uma das duas aleatoriamente
         const destino = apps[Math.floor(Math.random() * apps.length)];
-
-        // Redireciona o usuário automaticamente
         window.location.href = destino;
     </script>
 </head>
